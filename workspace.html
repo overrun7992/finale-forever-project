@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width">
+		<title>Indie Music Venue "Starry"</title>
+		<link rel="stylesheet" href="css/main.css" />
+		<script src="js/script.js" defer></script>
+		<script src="js/workspace.js" defer></script>
+	</head>
+	<body>
+		<nav>
+			<h1>Indie Music Venue "Starry"</h1>
+			<a href="index.html">Home</a>
+			<a href="playingtoday.html">Playing Today</a>
+			<a href="workspace.html">Workspace</a>
+			<a href="about.html">About</a>
+		</nav>
+		<main class="main">
+			<h1 class="mainTitle">Workspace for STARRY workers</h1>
+			<div class="wstab">
+				<h2>Customer counter:</h2>
+				<div class="counter">
+					<p id="count">0</p>
+					<button id="inc">+</button>
+				</div>
+			</div>
+
+			<div class="wstab">
+				<h2>Notes:</h2>
+				<input id="search" name="search" type="text" placeholder="New note..."></input>
+				<button id="submit">Add note</button>
+				<div id="notelist" class="notelist">
+				</div>
+			</div>
+
+			<div class="wstab">
+				<h2>Setlist:</h2>
+				<ul id="setlist">
+				</ul>
+			</div>
+		</main>
+		<footer>
+			<p>2026 Starry</p>
+		</footer>
+	</body>
+</html>

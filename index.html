@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width">
+		<title>Indie Music Venue "Starry"</title>
+		<link rel="stylesheet" href="css/main.css" />
+		<script src="js/index.js" defer></script>
+		<script src="js/script.js" defer></script>
+	</head>
+	<body>
+		<nav>
+			<h1>Indie Music Venue "Starry"</h1>
+			<a href="index.html">Home</a>
+			<a href="playingtoday.html">Playing Today</a>
+			<a href="workspace.html">Workspace</a>
+			<a href="about.html">About</a>
+		</nav>
+		<main class="main">
+			<h1 class="mainTitle">Welcome to STARRY!</h1>
+			<img alt="Photo of Starry's interior" src="img/starry.jpg" class="introImage" />
+			<section class="card fcenter">
+				<h2>About</h2>
+				<p>We host events for indie musicians and people who want to discover hidden talent!</p>
+				<p>Find us at Flughafen Str., 223 - open from 15:00 to 23:00</p>
+			</section>
+			<section class="card fcenter">
+				<h2>People</h2>
+				<div class="people">
+					<div class="person">
+						<div class="img">
+							<img alt="MEDICAL NEGLIGENCE logo" src="img/mn.jpg" />
+						</div>
+						<h3 aria-label="Band title">MEDICAL NEGLIGENCE</h3>
+						<p aria-label="Band description">Band formed in Mexico</p>
+					</div>
+					<div class="person">
+						<div class="img">
+							<img alt="SKILLET logo" src="img/skillet.jpg" />
+						</div>
+						<h3 aria-label="Band title">SKILLET</h3>
+						<p aria-label="Band description">Band formed in your memories</p>
+					</div>
+					<div class="person">
+						<div class="img">
+							<img alt="Sabaton logo" src="img/sabaton.png" />
+						</div>
+						<h3 aria-label="Band title">Sabaton</h3>
+						<p aria-label="Band description">Band formed in archives</p>
+					</div>
+					<div class="person">
+						<div class="img">
+							<img alt="Lord Of The Lost logo" src="img/lotl.jpg" />
+						</div>
+						<h3 aria-label="Band title">Lord Of The Lost</h3>
+						<p aria-label="Band description">They've been on Eurovision</p>
+					</div>
+				</div>
+			</section>
+			<section class="card fcenter">
+				<h2>Contact us</h2>
+				<form class="contactform">
+					<div class="cfinput">
+						<label for="name">Name</label>
+						<input id="name" type="text" placeholder="nayme" required></input>
+					</div>
+					<div class="cfinput">
+						<label for="contact">Contact info</label>
+						<input id="contact" type="text" placeholder="Phone number/E-Mail/etc." required></input>
+					</div>
+					<div class="cfinput">
+						<label for="message">Message</label>
+						<textarea id="message" type="text" placeholder="Hey! I want to ask..." required></textarea>
+					</div>
+
+					<button type="submit">Send!</button>
+				</form>
+			</section>
+		</main>
+		<footer>
+			<p>2026 Starry</p>
+		</footer>
+	</body>
+</html>
