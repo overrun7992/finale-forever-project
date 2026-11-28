@@ -1,5 +1,3 @@
-console.log("practice/lab 11");
-
 const countEl = document.getElementById("count");
 document.getElementById("inc").addEventListener("click", function () {
 	countEl.textContent = `${Number(countEl.textContent) + 1}`;

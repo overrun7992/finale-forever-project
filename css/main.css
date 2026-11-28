@@ -1,3 +1,9 @@
+:root {
+	--primary: hsl(151, 65%, 40%);
+	--accent: hsl(199, 70%, 45%);
+	--bg: hsl(151, 25%, 5%);
+	--accent2: hsl(199, 40%, 25%);
+}
 body {
 	padding: 0;
 	margin: 0;
@@ -6,7 +12,8 @@ body {
 	display: flex;
 	flex-direction: column;
 	/* #b48ccb oklch(0.7 0.1 313.27) */
-	background-color: #141016;
+	/* background-color: #141016; */
+	background-color: var(--bg);
 	color: #e6deea;
 	font-family: Lato;
 	font-weight: 500;
@@ -125,7 +132,8 @@ a {
 .mainTitle {
 	text-align: center;
 	padding: 24px 0;
-	background-color: oklch(0.2541 0.03 312.83);
+	background-color: var(--accent2);
+	/* background-color: oklch(0.2541 0.03 312.83); */
 	transform: skewX(-2deg);
 }
 .introImage {
