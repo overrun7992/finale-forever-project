@@ -6,11 +6,13 @@ Niche: Indie Music Venue
 
 ## Features
 
+- Vanilla HTML, JS, CSS; JS using DOM, events, forms, localStorage, fetch (mock API usage)
 - Contact form with validation
-- Cool effects
+- Animated effects
 - Search by bands playing
 - Workspace for workers (has counters, notes, uses web requests and localStorage)
 - Proper links for calling and e-mailing
+- Accessibility features: CSS `:focus-visible` fixes, ARIA, labeled forms
 
 ## How to run
 
